@@ -1,0 +1,36 @@
+@font-face {
+    font-family: 'DS-Digital';
+    src: url('../fonts/DS-DIGIB.TTF') format('truetype');
+}
+
+body {
+    background-color: #000000;
+    color: #00ff00;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.clock-container {
+    text-align: center;
+}
+
+.clock-title {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.clock {
+    font-family: 'DS-Digital', sans-serif;
+    font-size: 10rem;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.date {
+    font-size: 2.5rem;
+    margin-top: 10px;
+}
